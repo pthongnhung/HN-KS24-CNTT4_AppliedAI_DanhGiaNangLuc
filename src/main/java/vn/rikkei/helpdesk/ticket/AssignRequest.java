@@ -1,0 +1,8 @@
+package vn.rikkei.helpdesk.ticket;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+
+public record AssignRequest(
+        @NotBlank(message = "assignee là bắt buộc") @Email(message = "assignee phải là email hợp lệ") String assignee) {
+}
